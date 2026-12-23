@@ -1,5 +1,5 @@
 # Автозапчасти в Сочи и Адлере — подбор по VIN | SochiParts
-<meta name="google-site-verification" content="zw9KhOLOW4Hh6LFZWnKZSOfoAsIyahiAJqJ1mxywuK4" />
+
 Автозапчасти для иномарок и отечественных автомобилей в Сочи, Адлере и Красной Поляне. В [SochiParts](https://sochiparts.ru/?utm_source=github&utm_medium=referral&utm_campaign=sochi_auto_parts&utm_content=readme_hero) подберут оригиналы и проверенные аналоги по VIN за 2 минуты, назовут цену и наличие, а также доставят детали в Абхазию — Гагру, Пицунду, Гудауту и Сухум.
 
 ![SochiParts — автозапчасти в Сочи и Адлере с подбором по VIN](banner.svg)
@@ -79,7 +79,3 @@
 ### Где находится магазин автозапчастей в Адлере?
 
 Адрес: Адлер, ул. Демократическая, 50/7. Работаем ежедневно с 09:00 до 18:00, самовывоз возможен в день обращения при наличии детали.
-
-
-
-<meta name="google-site-verification" content="zw9KhOLOW4Hh6LFZWnKZSOfoAsIyahiAJqJ1mxywuK4" />
